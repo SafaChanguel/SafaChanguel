@@ -4,10 +4,7 @@ Engineering student at **École Centrale de Nantes** & **NTNU Trondheim**,
 graduating June 2026.
 
 **Data Engineer · Statistical Modelling · AI & ML**
-I work at the intersection of data and decision-making — translating complex analyses into actionable insights.
-
-<!--
-**SafaChanguel/SafaChanguel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at the intersection of data and decision-making translating complex analyses into actionable insights.
 
 ## 🔭 What I'm working on
 
@@ -41,5 +38,9 @@ especially in **health** and **sustainability**.
 - 💼 [LinkedIn](www.linkedin.com/in/safachanguel)  
 - 📧 safa.changuel.pro@gmail.com
 - 🌐 Open to opportunities in France 🇫🇷 and Europe 🇪🇺
+
+<!--
+**SafaChanguel/SafaChanguel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
 -->
