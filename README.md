@@ -8,7 +8,7 @@ I work at the intersection of data and decision-making translating complex analy
 
 ## 🔭 What I'm working on
 
-- **Master's thesis** — statistical analysis of Nordic consumption datasets 
+- **Master's thesis** : statistical analysis of Nordic consumption datasets 
   to explore carbon footprint drivers and sustainability–wellbeing trade-offs
 - Building my first public repos (bioinformatics pipelines & ML projects)
 
@@ -16,7 +16,7 @@ I work at the intersection of data and decision-making translating complex analy
 
 My path has gone through **bioinformatics** (NGS pipelines, genomic data, 
 Oxford Nanopore sequencing), **industrial ML** (forecasting models for 
-supply chain at Norsk Hydro), and **sustainability analytics** — which 
+supply chain at Norsk Hydro), and **sustainability analytics** which 
 gives me an unusual mix of biology grounding and data engineering.
 
 ## 🛠️ Stack
